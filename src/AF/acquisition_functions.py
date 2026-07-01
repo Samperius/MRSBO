@@ -18,7 +18,6 @@ class MRSBO(MCAcquisitionFunction):
         bounds: Optional[Tensor] = None,
         sampler: Optional[MCSampler] = None,
         maximize: bool = True,
-        mode: str = "",
         level_set_base_samples: int = 200,
         max_value_samples: int = 200,
         n_basis: int = 200,
@@ -50,7 +49,6 @@ class MRSBO(MCAcquisitionFunction):
         self.all_max_min_dist_x = None
         self.all_max_min_dist_r = None
         self.f_X_star = None
-        self.mode = mode
         efforts = 1
         max_efforts = 3
         self.max_value_sampling_success = False

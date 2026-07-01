@@ -67,7 +67,6 @@ def main():
     parser.add_argument("--mrsbo_max_value_samples", type=int, default=100)
     parser.add_argument("--mrsbo_n_basis", type=int, default=100)
     parser.add_argument("--mrsbo_split_samples", type=int, default=1)
-    parser.add_argument("--mrsbo_mode", type=str, default="noisy_IG")
 
     cfg = load_config(config_path="config.yaml")
     args = parser.parse_args()
@@ -92,7 +91,6 @@ def main():
                 "max_value_samples": torch.tensor([args.mrsbo_max_value_samples]),
                 'n_basis': torch.tensor([args.mrsbo_n_basis]),
                 'split_samples': torch.tensor([args.mrsbo_split_samples]),
-                'mode': args.mrsbo_mode,
             }
 
         elif args.af == "UCB":

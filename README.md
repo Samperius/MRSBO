@@ -107,7 +107,6 @@ pip install -r requirements.txt
 | `--mrsbo_max_value_samples`      | Samples for max-value estimation      | `100`      |
 | `--mrsbo_n_basis`                | Number of basis functions             | `100`      |
 | `--mrsbo_split_samples`          | Sample splitting parameter            | `1`        |
-| `--mrsbo_mode`                   | MRSBO mode                            | `noisy_IG` |
 
 ## Output
 

@@ -244,7 +244,6 @@ class BayesianOptimizer:
                     max_value_samples=self.AF_kwargs["max_value_samples"],
                     n_basis=self.AF_kwargs['n_basis'],
                     split_samples=self.AF_kwargs['split_samples'],
-                    mode=self.AF_kwargs['mode'],
                 )
                 mrsbo_success = self.AF.max_value_sampling_success
             except Exception as e:
