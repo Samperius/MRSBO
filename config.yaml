@@ -1,0 +1,35 @@
+# =====================
+# File and directory paths
+# =====================
+paths:
+  base_save_path: "results/BO_simulation"
+  raw_data: "./data/raw"
+  processed_data: "./data/processed"
+  models: "./artifacts/models"
+  figures: "./artifacts/figures"
+  logs: "./artifacts/logs"
+
+# =====================
+# Experiment settings
+# =====================
+experiment:
+  name: "baseline_run"
+  random_seed: 42
+  save_results: true
+
+# =====================
+# Model parameters
+# =====================
+model:
+  type: "bayesian_optimization"
+  n_init: 10
+  n_iter: 50
+  noise_level: 0.01
+
+# =====================
+# Runtime options
+# =====================
+runtime:
+  device: "cpu"   # or "cuda"
+  num_workers: 4
+

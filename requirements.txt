@@ -1,0 +1,11 @@
+torch
+matplotlib
+pandas
+numpy
+scipy
+botorch
+gpytorch
+pydantic
+pyyaml
+pygame
+box2d-py
